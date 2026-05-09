@@ -1,0 +1,9 @@
+[tool.poetry]
+name = "academic-manager"
+version = "1.0.0"
+description = "A local academic management system for students, teachers, and scientific groups."
+authors = ["Zachary"]
+
+[tool.poetry.dependencies]
+python = "^3.6"
+django = "==2.1"
